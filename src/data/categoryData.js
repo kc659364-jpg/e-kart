@@ -1,0 +1,60 @@
+const categoryData = [
+  {
+    id: 1,
+    name: "Fashion",
+    icon: "👕",
+    text: "Trendy apparel",
+    bgColor: "bg-blue-100",
+    slug: "mens-shirts",
+  },
+  {
+    id: 2,
+    name: "Electronics",
+    icon: "📱",
+    text: "Latest gadgets",
+    bgColor: "bg-purple-100",
+    slug: "smartphones",
+  },
+  {
+    id: 3,
+    name: "Home & Living",
+    icon: "🏠",
+    text: "Cozy furniture",
+    bgColor: "bg-yellow-100",
+    slug: "furniture",
+  },
+  {
+    id: 4,
+    name: "Beauty",
+    icon: "💄",
+    text: "Skincare makeup",
+    bgColor: "bg-pink-100",
+    slug: "beauty",
+  },
+  {
+    id: 5,
+    name: "Grocery",
+    icon: "🥦",
+    text: "Daily essentials",
+    bgColor: "bg-green-100",
+    slug: "groceries",
+  },
+  {
+    id: 6,
+    name: "Shoes",
+    icon: "👟",
+    text: "Footwear fashion",
+    bgColor: "bg-orange-100",
+    slug: "mens-shoes",
+  },
+  {
+    id: 7,
+    name: "Sports",
+    icon: "⚽",
+    text: "Sports & fitness",
+    bgColor: "bg-red-100",
+    slug: "sports-accessories",
+  },
+];
+
+export default categoryData;
